@@ -25,11 +25,12 @@
   'd-flex',
   'justify-content-center',
   'gap-3',
+  'ck-content',
 ] %}
 
 <div {{ attributes.addClass(classes).removeClass('alert') }}>
   {% if content -%}
-    <div class="alert-wrapper d-md-flex">{{- content -}}</div>
+    <span class="alert-wrapper d-md-flex">{{- content -}}</span>
   {%- endif %}
   {% if is_dismissible -%}
   {# The dismiss (close) button must have the class js-dismiss-button in order to work. #}
